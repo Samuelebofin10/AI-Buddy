@@ -1,0 +1,13 @@
+anthropic
+bleak
+python-dotenv
+requests
+SpeechRecognition
+PyAudio
+pyttsx3
+openmeteo-requests
+requests-cache
+retry-requests
+pandas
+numpy
+wikipedia
